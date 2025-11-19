@@ -178,3 +178,12 @@ This demonstrates strong skills in:
 **Author:** Areeba Khan
 **Internship:** Developer Hub
 **Task:** 04 – Gemini Health Chatbot
+
+![WhatsApp Image 2025-11-19 at 19 57 31](https://github.com/user-attachments/assets/525c362a-7c88-4a61-857d-0a16ce4448be)
+
+
+![WhatsApp Image 2025-11-19 at 20 29 42](https://github.com/user-attachments/assets/021ecde8-13f9-40ba-bd05-2f0e7ec42d10)
+
+
+
+

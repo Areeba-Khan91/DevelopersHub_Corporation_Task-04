@@ -21,7 +21,7 @@ from google.genai.errors import APIError
 from pyngrok import ngrok
 
 # --- Configuration ---
-GEMINI_API_KEY = "AIzaSyA8ZOawT7zsXhw_82z2QjBrwLgw6zPmTu0"
+GEMINI_API_KEY = "your_gemini_api_key"
 
 # --- FLASK APP Setup ---
 app = Flask(__name__)
@@ -83,7 +83,7 @@ def chat():
 # --- NGROK SETUP (To expose the Colab server to the internet) ---
 
 PORT = 5000
-# ngrok.set_auth_token("YOUR_NGROK_AUTH_TOKEN") # Optional
+# ngrok.set_auth_token("YOUR_NGROK_AUTH_TOKEN")
 public_url = ngrok.connect(PORT)
 
 print(f"\n--- Colab Backend Running ---")
